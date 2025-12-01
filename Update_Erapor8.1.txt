@@ -1,0 +1,4 @@
+1. Backup database dan Dataweb
+2. Update Php ke versi 8.2
+https://windows.php.net/download/#php-8.2-ts-vs16-x64
+3. Atur extention
